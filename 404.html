@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/restrung-site/style.css"><title>Restrung</title></head><body><main><header><a class="logo" href="/restrung-site/"><i><b></b></i>Restrung</a><nav aria-label="Site"><a href="/restrung-site/privacy.html">Privacy</a><a href="/restrung-site/terms.html">Terms</a><a href="/restrung-site/support.html">Support</a></nav></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><title>Restrung</title></head><body><main><header><a class="logo" href="/"><i><b></b></i>Restrung</a><nav aria-label="Site"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/support.html">Support</a></nav></header>
 <div id="tag" class="card" hidden>
 <h1>This racket is tracked with Restrung.</h1>
 <p class="muted">The sticker is a tag for the Restrung app. If the racket is yours, open the app to see its latest order; if you string at the shop, the app shows you whose racket this is.</p>
@@ -7,11 +7,11 @@
 </div>
 <div id="missing" class="card" hidden>
 <h1>That page isn't here.</h1>
-<p class="muted">Try the <a href="/restrung-site/">home page</a>.</p>
+<p class="muted">Try the <a href="/">home page</a>.</p>
 </div>
 <footer>AD Studios · Canada · <a href="mailto:racketsrestrung@gmail.com">racketsrestrung@gmail.com</a></footer></main>
 <script>
-// GitHub Pages serves this for any unknown path; a sticker link is /restrung-site/t/<token>
+// GitHub Pages serves this for any unknown path; a sticker link is /t/<token>, and old /restrung-site/t/<token> links redirect to it
 var m = location.pathname.match(/\/t\/([0-9a-fA-F]{12}|[0-9a-fA-F]{24})\/?$/);
 if (m) {
   var token = m[1].toLowerCase();
